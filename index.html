@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Church Website</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,600;0,700;1,200&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="pictures/logo2.jpg"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-window-close" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>   
+    <div class="text-box">
+        <h1>Hope Of Goodwill Church</h1>
+        <p>"The boundless riches of Grace and Truth"</p>
+        <a href="" class="hero-btn">Visit Us To Know More</a>
+    </div>
+
+    </section>
+
+    <!------------------------our branches------------------------------>
+
+    <section class="Service">
+        <h1>Our Branches:</h1>
+        <p>Expressing gratitude to God for the two branches<br>
+        all this can be done through prayer, acknowledging the blessings received,<br>
+        and recognizing the opportunities for growth and service</p>
+
+     <div class="row">
+        <div class="cumpas-col">
+            <h3>Tembisa Branch</h3>
+            <p>14 Pisces street,
+                Tlatlama section,
+                Tembisa, 1632</p>
+            <p>Time: 11am</p>
+            <p>Wednesday: Bible study @6pm</p>
+        </div>
+         <div class="cumpas-col">
+            <h3>Wallmansthal Branch</h3>
+            <p>Church Street,
+                Front Opposite the Army base</p>
+            <p>Time: 9am</p>
+            <p>Wednesday: Bible study @5pm</p>
+        </div>
+    
+     </div>
+    </section>
+
+    <!----------------Join us------------------------------------->
+
+    <section class="member">
+        <h1>Become A member</h1>
+        <a href="" class="hero-btn">Contact us</a>
+
+    </section>
+
+    <!-----------------------Footer------------------------------------->
+
+    <section class="footer">
+        <h1>About Us</h1>
+        
+         <div class="row">
+            <div class="cumpas-col">
+            <h3>Our Vision</h3>
+            <p>To point and lead people to their only hope of goodwill,<br>
+                which is Jesus Christ our Lord and Saviour, so that we together can be conformed into His image<br>
+                and to make disciples of all nations and raise them up as mature sons & daughters.</p>
+            
+             </div>
+         <div class="cumpas-col">
+            <h3>Our Mission</h3>
+            <p>To experience and grow in the knowledge of our creator and Lord Jesus Christ throuhg:</p>
+                <ul>
+                    <li>Preaching the Gospel</li>
+                    <li>Teaching of the Word</li>
+                    <li>liWorship & Prayer</li>
+                    <li>The Outreach</li>
+                 </ul>
+         </div>
+        
+    
+        </div>
+         <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-instagram"></i>
+         </div>
+        
+    </section>
+
+<!-----------------JavaScript for toggle menu--------------------->
+
+    <script>
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+   
+</body>
+
+</html>
